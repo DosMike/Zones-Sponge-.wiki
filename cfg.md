@@ -82,3 +82,16 @@ Maybe we want him to automatically get his daily kit after leaving this zone. Th
   ]
 }
 ```
+
+**Additional Command parameters**
+
+In order to be able to execute almost any command you need additional player data. For this, I added the target `@t` for the person triggering the action and the player coordinates are represented by `@t.x @t.y` and `@t.z`
+
+Furthermore you can add command meta in front of the command slash `/`, they are formatted `key:value;key:value`...
+
+*Currently supported command meta:*
+- `delay` allows you to delay a command by value seconds.
+
+Let's say you want to play a sound at the player, delayed by 0.1 seconds. The command would then look like this:
+
+`delay:0.1/playsound minecraft:item.shield.block player @t @t.x @t.y @t.z`
