@@ -89,8 +89,8 @@ In order to be able to execute almost any command you need additional player dat
 
 Furthermore you can add command meta in front of the command slash `/`, they are formatted `key:value;key:value`...
 
-*Currently supported command meta:*
-- `delay` allows you to delay a command by value seconds.
+*Currently supported command meta:*<br>
+&#x2003;&bull; `delay` &#x2003; allows you to delay a command by value seconds.
 
 Let's say you want to play a sound at the player, delayed by 0.1 seconds. The command would then look like this:
 
